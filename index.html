@@ -2,12 +2,12 @@
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Business Skills · Sua ideia, produto ou serviço não é ruim. O que falta é a ESTRUTURA certa!</title>
+<title>Business Skills · Descubra se a sua ideia para em pé antes de gastar dinheiro com ela</title>
 <meta name="description" content="15 skills que transformam o seu Claude ou ChatGPT num consultor de negócio: ele pergunta tudo na ordem certa, aponta onde a ideia tem furo e entrega a oferta, os números e a página de vendas prontos. Funciona no plano grátis. R$ 47 ou 10x de R$ 5,70, com 7 dias de garantia.">
 <meta name="theme-color" content="#FBF7F0">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Business Skills · Sua ideia, produto ou serviço não é ruim. O que falta é a ESTRUTURA certa!">
+<meta property="og:title" content="Business Skills · Descubra se a sua ideia para em pé antes de gastar">
 <meta property="og:description" content="15 skills para Claude e ChatGPT que perguntam tudo na ordem certa e, no fim, entregam a oferta, os números e a página de vendas prontos. Funciona no plano grátis.">
 <!-- TODO: og:image — subir uma imagem 1200x630 e colocar aqui: <meta property="og:image" content="https://SEU-DOMINIO/og.png"> -->
 <!-- TODO: og:url — <meta property="og:url" content="https://SEU-DOMINIO/"> -->
@@ -33,29 +33,6 @@
 </script>
 <!-- InitiateCheckout e Purchase NÃO são disparados aqui: a integração Cakto → Meta dispara. -->
 <!-- Fim do Meta Pixel -->
-<!-- Google Analytics 4 (retenção da VSL). COLE O ID DA MÉTRICA (G-...) em GA_ID -->
-<script>
-  var GA_ID = 'G-3X8WLFTDG7';
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ dataLayer.push(arguments); }
-  if (GA_ID) {
-    var gs = document.createElement('script'); gs.async = true;
-    gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(gs);
-    gtag('js', new Date()); gtag('config', GA_ID);
-  }
-  window.gaEvento = function (nome, params) { if (GA_ID) gtag('event', nome, params || {}); };
-</script>
-<!-- Fim do Google Analytics -->
-<!-- VSL: esconde a oferta até 30 s depois da chamada do vídeo -->
-<script>
-(function(){try{
-  var q=location.search;
-  if(/[?&]liberar(=|&|$)/.test(q)||localStorage.getItem('bs_vsl_liberada')==='1'){return}
-  document.documentElement.className+=' vsl-lock';
-}catch(e){}})();
-</script>
-
 
 <!-- COLE AQUI O SCRIPT DO MICROSOFT CLARITY -->
 
@@ -364,54 +341,18 @@ html.bm-lock,html.bm-lock body{overflow:hidden}
 }
 .nw{white-space:nowrap}
 #para-quem .lead{text-wrap:wrap}
-
-/* ===== versão VSL ===== */
-.vsl-hero .stack{display:flex!important;flex-direction:column;align-items:center;text-align:center;max-width:760px;margin:0 auto;gap:18px}
-.vsl-hero .hero-copy{align-items:center}
-.vsl-hero .hero-offer{width:100%;max-width:460px;align-items:stretch}
-.vsl{width:min(62vw,300px);display:flex;flex-direction:column;align-items:center;gap:10px}
-.vsl-frame{position:relative;width:100%;aspect-ratio:9/16;border:2px solid var(--ink);border-radius:22px;overflow:hidden;background:#F5EFE6;box-shadow:6px 6px 0 var(--ink)}
-.vsl-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#F5EFE6}
-.vsl-som{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;width:82%;padding:16px 12px 14px;border:2px solid var(--ink);border-radius:18px;background:var(--orange);color:var(--ink);box-shadow:0 4px 0 var(--ink);font:700 1rem/1.2 Inter,system-ui,sans-serif;cursor:pointer;animation:vslPulse 1.6s ease-in-out infinite}
-.vsl-som small{font-weight:600;font-size:.86rem}
-.vsl-som svg{width:34px;height:34px}
-@keyframes vslPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.04)}}
-.vsl-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;background:rgba(28,27,26,.28);cursor:pointer}
-.vsl-play span{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:var(--orange);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink)}
-.vsl-play svg{width:30px;height:30px;margin-left:4px}
-.vsl-play[hidden],.vsl-som[hidden]{display:none}
-.vsl-prog{position:absolute;left:0;right:0;bottom:0;height:5px;background:rgba(28,27,26,.12)}
-.vsl-prog span{display:block;height:100%;width:0;background:var(--orange)}
-.vsl-aviso{font-size:.82rem;color:var(--muted);font-weight:600}
-html.vsl-lock .hero-offer,html.vsl-lock section,html.vsl-lock #fim-bloco-2,html.vsl-lock #barra{display:none!important}
-html.vsl-lock body{padding-bottom:0}
-html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
-@keyframes vslIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.vsl-som,html.vsl-liberada .hero-offer{animation:none}}
 </style>
 </head>
 <body>
 <div style="background: #FBF7F0; color: #1C1B1A; font-family: Inter, system-ui, sans-serif; overflow-x: hidden">
 
-<header class="hero vsl-hero" id="topo">
+<header class="hero" id="topo">
   <div class="wrap hero-grid">
     <div class="stack">
       
       <div class="hero-copy">
-        <h1>Sua ideia, produto ou serviço não é ruim<br>O que falta é a <span class="mark">ESTRUTURA certa!</span></h1>
-        <p class="lead">Em 3 minutos vou te mostrar como a estrutura certa pode salvar até mesmo aquela PIOR ideia.</p>
-      </div>
-
-      <div class="vsl" id="vsl-box">
-        <div class="vsl-frame">
-          <video id="vsl" playsinline webkit-playsinline muted autoplay preload="auto" poster="vsl/capa.webp" disablepictureinpicture controlslist="nodownload noplaybackrate nofullscreen">
-            <source id="vsl-src" src="vsl/vsl-business-skills.mp4" type="video/mp4">
-          </video>
-          <button type="button" class="vsl-som" id="vsl-som"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span id="vsl-som-t">Seu vídeo já começou</span><small id="vsl-som-s">Toque para ouvir</small></button>
-          <button type="button" class="vsl-play" id="vsl-play" aria-label="Continuar o vídeo" hidden><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></button>
-          <div class="vsl-prog" aria-hidden="true"><span id="vsl-fill"></span></div>
-        </div>
-        <p class="vsl-aviso">Confira se o som do celular está ligado</p>
+        <h1>Descubra se a sua ideia <span class="mark">para em pé</span> antes de gastar&nbsp;<span style="color: rgb(255, 128, 0)">1</span> real com ela</h1>
+        <p class="lead">15&nbsp;skills PODEROSAS que transformam o seu Claude ou ChatGPT num consultor de negócio.</p>
       </div>
       <div class="hero-offer">
       <div class="mc" id="mini-etapas" aria-roledescription="carrossel" aria-label="As 15 etapas do Business Skills">
@@ -430,7 +371,7 @@ html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
           <span class="price-big">10x&nbsp;de&nbsp;R$&nbsp;5,70</span>
           <span class="price-sub">ou R$&nbsp;47 à vista · pagamento único</span>
           <div class="cta" style="margin-top:8px">
-            <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="hero">ESTRUTURA</a>
+            <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="hero">Quero testar minha ideia</a>
             <p class="micro">7&nbsp;dias de garantia · acesso no seu<br>e-mail logo depois da compra</p>
           </div>
         </div>
@@ -537,7 +478,7 @@ html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
     </div>
 
     <div class="cta" style="align-self:center;margin-top:12px">
-      <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="como-funciona">ESTRUTURA</a>
+      <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="como-funciona">Quero testar minha ideia</a>
       <p class="micro">R$&nbsp;47 ou 10x&nbsp;de&nbsp;R$&nbsp;5,70 · 7&nbsp;dias de garantia</p>
     </div>
   </div>
@@ -648,7 +589,7 @@ html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
       
       
       <div class="cta" style="margin-top:10px">
-        <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="oferta">ESTRUTURA</a>
+        <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="oferta">Quero o Business Skills por R$&nbsp;47</a>
         <p class="micro">Pagamento seguro pela Cakto ·<br>Pix ou cartão · 7&nbsp;dias de garantia</p>
       </div>
     </div>
@@ -698,7 +639,7 @@ html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
     <h2>Sua ideia <span class="mark">para em pé</span>? Descubra antes de gastar.</h2>
     <p class="lead">Começar sem a direção certa é como dar um tiro no escuro!!<br>O Business Skills te guia, etapa por etapa até a execução.<br>Além de você receber + 5&nbsp;bônus exclusivos.</p>
     <div class="cta" style="margin-top:6px">
-      <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="final">ESTRUTURA</a>
+      <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="final">Quero testar minha ideia</a>
       <p class="micro">Pagamento único · 7&nbsp;dias de garantia ·<br>funciona no Claude e no ChatGPT grátis</p>
     </div>
     <div class="ps" style="margin-top:28px;width:100%">
@@ -736,87 +677,14 @@ html.vsl-liberada .hero-offer{animation:vslIn .6s ease both}
       <li><span class="bm-n">4</span><span><b>Primeira Venda em 7&nbsp;Dias:</b> plano dia a dia para a sua primeira venda.</span></li>
       <li><span class="bm-n">5</span><span><b>Identidade Visual:</b> nome, cores, fontes e logotipo simples.</span></li>
     </ol>
-    <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="modal-bonus">ESTRUTURA</a>
+    <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="modal-bonus">Quero testar minha ideia</a>
   </div>
 </div>
 <div class="bar" id="barra" aria-hidden="true">
   <span class="bp">R$&nbsp;47 · 10x R$&nbsp;5,70<small>7&nbsp;dias de garantia</small></span>
-  <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="barra-fixa">ESTRUTURA</a>
+  <a class="btn" href="https://pay.cakto.com.br/wvmx5wa_1390885" data-cta="barra-fixa">Quero testar</a>
 </div>
 </div>
-<script>
-/* VSL: a oferta aparece em 3:43, quando ele diz "Toca agora no botão ESTRUTURA" (escolha do Richard em 26/12) */
-(function () {
-  var MARCA = 223.2;   // segundo do vídeo em que ele diz "Toca agora no botão ESTRUTURA" (3:43)
-  var ESPERA = 0;      // segundos depois desse ponto até a oferta aparecer
-  var KEY = 'bs_vsl_liberada';
-  var root = document.documentElement;
-  var v = document.getElementById('vsl');
-  if (!v) return;
-  var som = document.getElementById('vsl-som'), play = document.getElementById('vsl-play');
-  var fill = document.getElementById('vsl-fill'), src = document.getElementById('vsl-src');
-  var liberou = !root.classList.contains('vsl-lock'), contando = false, comSom = false;
-
-  function liberar() {
-    if (liberou) return;
-    liberou = true;
-    root.classList.remove('vsl-lock');
-    root.classList.add('vsl-liberada');
-    marca('Oferta_Liberada');
-    try { localStorage.setItem(KEY, '1'); } catch (e) {}
-    // os carrosséis medem a largura na abertura; como estavam escondidos, medem de novo agora
-    requestAnimationFrame(function () { try { window.dispatchEvent(new Event('resize')); } catch (e) {} });
-  }
-  function ligarSom() {
-    comSom = true;
-    marca('VSL_Som');
-    som.hidden = true;
-    v.muted = false;
-    try { v.currentTime = 0; } catch (e) {}
-    var p = v.play(); if (p && p.catch) p.catch(function () { play.hidden = false; });
-  }
-  som.addEventListener('click', ligarSom);
-  play.addEventListener('click', function () { if (v.ended) { try { v.currentTime = 0; } catch (e) {} } v.play(); });
-  v.addEventListener('click', function () { if (!comSom) { ligarSom(); } else if (!v.paused) { v.pause(); } });
-  v.addEventListener('play', function () { play.hidden = true; });
-  v.addEventListener('pause', function () { if (comSom) play.hidden = false; });
-  // retenção no pixel (grátis): cada marco conta uma vez por visita, só depois que a pessoa liga o som
-  var MARCOS = [[30, 'VSL_30s'], [60, 'VSL_1min'], [120, 'VSL_2min'], [160, 'VSL_Preco'], [180, 'VSL_3min'], [208.6, 'VSL_Aviso30s'], [224, 'VSL_Fim']];
-  var feitos = {};
-  function marca(nome) {
-    if (feitos[nome]) return; feitos[nome] = 1;
-    if (typeof window.fbq === 'function') window.fbq('trackCustom', nome);
-    if (window.gaEvento) window.gaEvento(nome.toLowerCase());
-  }
-  // Analytics: um ponto a cada 10 s (vsl_s010, vsl_s020 ... vsl_s230), cada um uma vez por visita
-  function ga10(t) {
-    for (var x = 10; x <= t; x += 10) {
-      var nome = 'vsl_s' + ('00' + x).slice(-3);
-      if (!feitos[nome]) { feitos[nome] = 1; if (window.gaEvento) window.gaEvento(nome); }
-    }
-  }
-  [].forEach.call(document.querySelectorAll('a[data-cta]'), function (a) {
-    a.addEventListener('click', function () { if (window.gaEvento) window.gaEvento('clique_estrutura', { bloco: a.getAttribute('data-cta') }); });
-  });
-  v.addEventListener('timeupdate', function () {
-    if (v.duration) fill.style.width = (v.currentTime / v.duration * 100) + '%';
-    if (comSom) { MARCOS.forEach(function (m) { if (v.currentTime >= m[0]) marca(m[1]); }); ga10(v.currentTime); }
-    if (!liberou && !contando && v.currentTime >= MARCA) {
-      contando = true;
-      setTimeout(liberar, Math.max(0, ESPERA - (v.currentTime - MARCA)) * 1000);
-    }
-  });
-  // se o vídeo não carregar, a oferta aparece na hora para não perder a venda
-  if (src) src.addEventListener('error', liberar);
-  v.addEventListener('error', liberar);
-  // autoplay mudo; se o celular bloquear, o mesmo botão vira "Toque para assistir"
-  var p = v.play();
-  if (p && p.catch) p.catch(function () {
-    document.getElementById('vsl-som-t').textContent = 'Toque para assistir';
-    document.getElementById('vsl-som-s').textContent = 'com som';
-  });
-})();
-</script>
 <script>
 (function () {
   // 1. Repasse de UTMs (utm_*, fbclid etc.) para todos os links do checkout
